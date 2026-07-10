@@ -1,0 +1,13 @@
+{
+	"geometry": "skinpacks/skins.json",
+	"skins": [
+		{
+			"localization_name": "jjk",
+			"geometry": "geometry.humanoid.custom",
+			"texture": "jjk.png",
+			"type": "free"
+		}
+	],
+	"serialize_name": "jjkskinpack",
+	"localization_name": "jjkskinpack"
+}

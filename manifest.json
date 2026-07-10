@@ -1,0 +1,42 @@
+{
+	"format_version": 2,
+	"metadata": {
+		"authors": [
+			"MuteWharf194906 (Aashir Sajjad)"
+		],
+		"generated_with": {
+			"bridge": [
+				"2.7.54"
+			],
+			"dash": [
+				"0.11.7"
+			]
+		}
+	},
+	"header": {
+		"name": "JJK Skin Pack",
+		"description": "This skin pack adds JJK skins to vanilla Minecrfat Bedrock.",
+		"min_engine_version": [
+			1,
+			21,
+			120
+		],
+		"uuid": "aaceff37-c5aa-42cd-9e2f-3a15b248ce62",
+		"version": [
+			1,
+			0,
+			1
+		]
+	},
+	"modules": [
+		{
+			"type": "skin_pack",
+			"uuid": "035b9080-2853-4844-9fc7-da228422a0a8",
+			"version": [
+				1,
+				0,
+				0
+			]
+		}
+	]
+}
